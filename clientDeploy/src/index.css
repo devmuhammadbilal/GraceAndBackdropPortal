@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  /* The Grace & Backdrop Brand Colors */
+  --color-grace-navy: #0f172a;
+  --color-grace-gold: #d4af37;
+  --color-grace-cream: #fdfbf7;
+
+  /* The Modern Fonts */
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+/* Base Styles */
+body {
+  background-color: var(--color-grace-cream);
+  color: var(--color-grace-navy);
+  font-family: var(--font-sans);
+}
